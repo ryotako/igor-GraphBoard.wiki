@@ -1,4 +1,7 @@
 [:us:](https://github.com/ryotako/igor-GraphBoard/blob/master/README.md) :jp:
+
+[IgorExchange](http://www.igorexchange.com/project/GraphBoard)
+
 # igor-GraphBoard
 GraphBoard.ipfはIgor Proの新しいグラフ選択インターフェイスです．
 
